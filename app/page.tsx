@@ -81,33 +81,34 @@ function GeoAIBackground() {
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#081522] text-white">
+    <main className="min-h-screen overflow-x-clip bg-[#081522] text-white">
 
       {/* ================= HEADER ================= */}
 
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#081522]/95 backdrop-blur-xl">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-5">
+        <nav className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-5">
           <Link
             href="/"
-            className="shrink-0 text-base font-bold tracking-tight sm:text-lg"
+            className="min-w-0 text-sm font-bold leading-tight tracking-tight sm:text-lg"
           >
-            Zana Kassoum Koné,{" "}
-            <span className="text-emerald-400">
+            Zana Kassoum Koné
+            <span className="hidden sm:inline">, </span>
+            <span className="block text-[11px] font-semibold text-emerald-400 sm:inline sm:text-lg sm:font-bold">
               Data Scientist & GeoAI Engineer
             </span>
           </Link>
 
-          <div className="flex items-center gap-3 sm:gap-6">
+          <div className="flex shrink-0 items-center gap-3 sm:gap-6">
 
             {/* MENU DES PROJETS */}
 
             <details className="project-dropdown relative">
-              <summary className="flex cursor-pointer list-none items-center gap-2 rounded-full border border-emerald-400/50 px-4 py-2.5 text-sm font-medium text-emerald-300 transition hover:bg-emerald-400/10">
+              <summary className="flex cursor-pointer list-none items-center gap-1.5 whitespace-nowrap rounded-full border border-emerald-400/50 px-3 py-2 text-xs font-medium text-emerald-300 transition hover:bg-emerald-400/10 sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm">
                 Voir mes réalisations
                 <span className="dropdown-arrow text-xs">⌄</span>
               </summary>
 
-              <div className="project-dropdown-menu absolute right-0 top-full z-50 mt-3 w-[min(88vw,390px)] overflow-hidden rounded-xl border border-white/10 bg-[#102638] p-2 shadow-2xl">
+              <div className="project-dropdown-menu absolute right-0 top-full z-50 mt-3 w-[calc(100vw-2rem)] overflow-hidden rounded-xl border border-white/10 bg-[#102638] p-2 shadow-2xl sm:w-[390px]">
                 <div className="px-4 py-3">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-emerald-400">
                     Selected Projects
@@ -168,23 +169,23 @@ export default function Home() {
 
       <section
         id="home"
-        className="relative isolate flex min-h-[85vh] items-center justify-center overflow-hidden px-6 py-12 sm:py-20"
+        className="relative isolate flex min-h-[80svh] items-center justify-center overflow-hidden px-4 py-12 sm:min-h-[85vh] sm:px-6 sm:py-20"
       >
         <GeoAIBackground />
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl -translate-y-10 sm:-translate-y-24">
+        <div className="relative z-10 mx-auto w-full max-w-7xl -translate-y-4 sm:-translate-y-24">
           <div className="mx-auto max-w-6xl text-center">
-            <p className="mb-8 text-xs font-medium uppercase tracking-[0.3em] text-slate-300">
+            <p className="mb-6 text-[10px] font-medium uppercase tracking-[0.2em] text-slate-300 sm:mb-8 sm:text-xs sm:tracking-[0.3em]">
               WELCOME TO MY PROFESSIONAL PORTFOLIO
             </p>
 
-            <h2 className="mx-auto mt-8 max-w-4xl text-xl font-medium leading-relaxed text-slate-100 sm:text-2xl">
+            <h2 className="mx-auto mt-6 max-w-4xl text-xl font-medium leading-relaxed text-slate-100 sm:mt-8 sm:text-2xl">
               Data Science, Geospatial Intelligence
               <span className="text-emerald-400"> & </span>
               Generative AI.
             </h2>
 
-            <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-slate-300 sm:text-base">
+            <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-300 sm:mt-6 sm:text-base sm:leading-8">
               Je conçois des approches de modélisation et des solutions
               d'intelligence artificielle pour transformer les données
               en informations utiles à la décision, à la recherche et
@@ -194,7 +195,7 @@ export default function Home() {
             {/* EXPERTISE SLIDER */}
 
             <div
-              className="expertise-window mx-auto mt-12"
+              className="expertise-window mx-auto mt-10 sm:mt-12"
               aria-label="Mes trois domaines d'expertise"
             >
               <div className="expertise-track">
@@ -248,17 +249,17 @@ export default function Home() {
 
             {/* BOUTONS */}
 
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4">
               <a
                 href="#about"
-                className="rounded-full bg-emerald-400 px-7 py-3.5 text-sm font-semibold text-[#081522] transition hover:-translate-y-1 hover:bg-emerald-300"
+                className="w-full max-w-xs rounded-full bg-emerald-400 px-7 py-3.5 text-center text-sm font-semibold text-[#081522] transition hover:-translate-y-1 hover:bg-emerald-300 sm:w-auto"
               >
                 Découvrir mon profil
               </a>
 
               <a
                 href="mailto:konezanakassoum@gmail.com"
-                className="rounded-full border border-white/20 bg-[#081522]/30 px-7 py-3.5 text-sm text-white backdrop-blur-sm transition hover:border-emerald-400 hover:text-emerald-300"
+                className="w-full max-w-xs rounded-full border border-white/20 bg-[#081522]/30 px-7 py-3.5 text-center text-sm text-white backdrop-blur-sm transition hover:border-emerald-400 hover:text-emerald-300 sm:w-auto"
               >
                 Me contacter
               </a>
@@ -271,7 +272,7 @@ export default function Home() {
 
       <section
         id="about"
-        className="relative z-10 border-t border-white/10 bg-[#0b1c2a] px-6 py-16"
+        className="relative z-10 border-t border-white/10 bg-[#0b1c2a] px-4 py-14 sm:px-6 sm:py-16"
       >
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[0.8fr_1.2fr]">
           <div>
@@ -279,12 +280,12 @@ export default function Home() {
               À propos
             </p>
 
-            <h2 className="mt-4 text-3xl font-semibold">
+            <h2 className="mt-4 text-2xl font-semibold sm:text-3xl">
               Science, technologie et innovation.
             </h2>
           </div>
 
-          <div className="space-y-4 text-sm leading-8 text-slate-400">
+          <div className="space-y-4 text-sm leading-7 text-slate-400 sm:leading-8">
             <p>
               Data Scientist chez Data354 à Abidjan, je travaille sur
               des problématiques de Data Science, de modélisation
@@ -312,13 +313,13 @@ export default function Home() {
 
       <section
         id="training"
-        className="border-t border-white/10 bg-[#081522] px-6 py-16 sm:py-20"
+        className="border-t border-white/10 bg-[#081522] px-4 py-14 sm:px-6 sm:py-20"
       >
         <div className="mx-auto max-w-7xl">
 
           {/* TITRE DE SECTION */}
 
-          <div className="mb-12 max-w-2xl">
+          <div className="mb-10 max-w-2xl sm:mb-12">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
               Formation & Transmission
             </p>
@@ -372,9 +373,9 @@ export default function Home() {
 
           {/* ================= FORMATION SUCAF ================= */}
 
-          <div className="mt-16 border-t border-white/10 pt-10">
+          <div className="mt-14 border-t border-white/10 pt-10 sm:mt-16">
 
-            <div className="mb-8 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+            <div className="mb-6 flex flex-col justify-between gap-4 sm:mb-8 lg:flex-row lg:items-end">
 
               <div>
                 <p className="text-xs font-semibold text-emerald-400">
@@ -416,7 +417,7 @@ export default function Home() {
 
       <section
         id="contact"
-        className="border-t border-white/10 bg-[#0b1c2a] px-6 py-16"
+        className="border-t border-white/10 bg-[#0b1c2a] px-4 py-14 sm:px-6 sm:py-16"
       >
         <div className="mx-auto max-w-7xl">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
@@ -425,7 +426,7 @@ export default function Home() {
 
           <div className="mt-5 flex flex-col justify-between gap-8 md:flex-row md:items-end">
             <div>
-              <h2 className="max-w-2xl text-3xl font-semibold sm:text-4xl">
+              <h2 className="max-w-2xl text-2xl font-semibold sm:text-4xl">
                 Collaborons sur de nouvelles idées.
               </h2>
 
@@ -446,7 +447,7 @@ export default function Home() {
 
       {/* ================= FOOTER ================= */}
 
-      <footer className="border-t border-white/10 px-6 py-6">
+      <footer className="border-t border-white/10 px-4 py-6 sm:px-6">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 text-xs text-slate-500 sm:flex-row">
           <p>
             © 2026 Zana Kassoum Koné. Tous droits réservés.

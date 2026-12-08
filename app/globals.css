@@ -389,5 +389,14 @@ body {
   .expertise-panel:nth-child(-n + 3) {
     display: flex;
   }
-
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  
+  .expertise-window {
+    max-width: 100%;
+    overflow: hidden;
+  }
 }
