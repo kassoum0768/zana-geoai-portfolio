@@ -334,49 +334,10 @@ export default function Home() {
             </p>
           </div>
 
-          {/* ================= FORMATION UFHB ================= */}
-
-          <div className="grid items-center gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-
-            <div>
-              <p className="text-xs font-semibold text-emerald-400">
-                PROJET GEOCOMPÉTENCES
-              </p>
-
-              <h3 className="mt-3 text-xl font-semibold">
-                Python & Intelligence Artificielle
-              </h3>
-
-              <p className="mt-2 text-sm text-slate-400">
-                Université Félix Houphouët-Boigny · Cocody
-              </p>
-
-              <p className="mt-4 text-sm leading-7 text-slate-400">
-                Formation des étudiants de Licence 3 en Géographie
-                aux compétences numériques, à la programmation Python,
-                à l'analyse et à la visualisation des données, ainsi
-                qu'aux applications de la Data Science et de l'IA.
-              </p>
-
-              <span className="mt-5 inline-block text-xs text-slate-500">
-                Enseignement · Python · Data Science · GeoAI
-              </span>
-            </div>
-
-            {/* GALERIE UFHB */}
-
-            <TrainingGallery
-              photos={trainingPhotos}
-              organization="UFHB"
-            />
-          </div>
-
           {/* ================= FORMATION SUCAF ================= */}
 
-          <div className="mt-14 border-t border-white/10 pt-10 sm:mt-16">
-
+          <div>
             <div className="mb-6 flex flex-col justify-between gap-4 sm:mb-8 lg:flex-row lg:items-end">
-
               <div>
                 <p className="text-xs font-semibold text-emerald-400">
                   FORMATION EXÉCUTIVE
@@ -408,6 +369,42 @@ export default function Home() {
             <TrainingGallery
               photos={sucafPhotos}
               organization="SUCAF"
+            />
+          </div>
+
+          {/* ================= FORMATION UFHB ================= */}
+
+          <div className="mt-14 grid items-center gap-8 border-t border-white/10 pt-10 sm:mt-16 lg:grid-cols-[0.8fr_1.2fr]">
+            <div>
+              <p className="text-xs font-semibold text-emerald-400">
+                PROJET GEOCOMPÉTENCES
+              </p>
+
+              <h3 className="mt-3 text-xl font-semibold">
+                Python & Intelligence Artificielle
+              </h3>
+
+              <p className="mt-2 text-sm text-slate-400">
+                Université Félix Houphouët-Boigny · Cocody
+              </p>
+
+              <p className="mt-4 text-sm leading-7 text-slate-400">
+                Formation des étudiants de Licence 3 en Géographie
+                aux compétences numériques, à la programmation Python,
+                à l'analyse et à la visualisation des données, ainsi
+                qu'aux applications de la Data Science et de l'IA.
+              </p>
+
+              <span className="mt-5 inline-block text-xs text-slate-500">
+                Enseignement · Python · Data Science · GeoAI
+              </span>
+            </div>
+
+            {/* GALERIE UFHB */}
+
+            <TrainingGallery
+              photos={trainingPhotos}
+              organization="UFHB"
             />
           </div>
         </div>
